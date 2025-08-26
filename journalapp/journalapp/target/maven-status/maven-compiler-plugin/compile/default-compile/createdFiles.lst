@@ -1,0 +1,4 @@
+net\rana\journalapp\entity\JournalEntry.class
+net\rana\journalapp\controller\JournalEntryController.class
+net\rana\journalapp\journalapp.class
+net\rana\journalapp\controller\HealthCheck.class
